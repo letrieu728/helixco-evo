@@ -1,6 +1,6 @@
 # helixco-evo - Tái thực nghiệm và mở rộng HELIX
 
-Kho mã nguồn, cấu hình, patch và dữ liệu máy đọc được của phần tái thực nghiệm và mở rộng bài báo HELIX do nhóm tự chạy. Repo chỉ giữ phần kĩ thuật để chạy lại và kiểm tra số liệu: không có ảnh, slide, kịch bản thuyết trình, ghi chú văn bản hay lịch trình. Bản đầy đủ trước khi dọn nằm ở nhánh `archive/truoc-khi-don-2026-12-09`.
+Kho mã nguồn, cấu hình, patch và dữ liệu máy đọc được của phần tái thực nghiệm và mở rộng bài báo HELIX do nhóm tự chạy
 
 **Nhóm thực hiện:** Lê Quốc Triệu (24022750) và Nguyễn Sỹ Việt (24022758), Nhóm 19, Trường Đại học Công nghệ, ĐHQGHN (VNU-UET). Bài tập môn học dưới sự hướng dẫn của PGS.TS Hà Quang Thụy.
 
